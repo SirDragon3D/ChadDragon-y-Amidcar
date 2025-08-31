@@ -1,0 +1,61 @@
+{
+  "tcp_alloc": {
+    "allowed": 6,
+    "claimed": 1,
+    "desired": 1
+  },
+  "tunnels": [
+    {
+      "active": true,
+      "alloc": {
+        "data": {
+          "assigned_domain": "report-testimony.gl.joinmc.link",
+          "assigned_srv": "report-testimony.gl.joinmc.link",
+          "assignment": {
+            "type": "shared-ip"
+          },
+          "id": "386a287d-71c3-4078-a5ca-df9a5d5c6f38",
+          "ip_hostname": "25.ip.gl.ply.gg",
+          "ip_type": "both",
+          "port_end": 56139,
+          "port_start": 56138,
+          "region": "global",
+          "static_ip4": "147.185.221.25",
+          "static_ip6": "2602:fbaf:0:1::19",
+          "tunnel_ip": "2602:fbaf:0:1::19"
+        },
+        "status": "allocated"
+      },
+      "created_at": "2025-08-31T03:14:29.713615Z",
+      "disabled_reason": null,
+      "domain": null,
+      "expire_notice": null,
+      "firewall_id": null,
+      "id": "1ce31a50-7b39-4c9d-8d75-2aee8770676a",
+      "name": "Minecraft Java",
+      "origin": {
+        "data": {
+          "agent_id": "567282c6-e41d-476d-b2a9-79d5cd754da0",
+          "agent_name": "from-key-b9c9",
+          "local_ip": "127.0.0.1",
+          "local_port": 25565
+        },
+        "type": "agent"
+      },
+      "port_count": 1,
+      "port_type": "tcp",
+      "proxy_protocol": null,
+      "ratelimit": {
+        "bytes_per_second": null,
+        "packets_per_second": null
+      },
+      "region": "global",
+      "tunnel_type": "minecraft-java"
+    }
+  ],
+  "udp_alloc": {
+    "allowed": 6,
+    "claimed": 0,
+    "desired": 0
+  }
+}
